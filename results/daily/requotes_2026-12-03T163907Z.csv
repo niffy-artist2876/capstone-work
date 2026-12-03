@@ -1,0 +1,4 @@
+market,pt_sold,size_usd,usdc_out,s_o,note,quoted_utc
+PT-reUSD-10DEC2026,18338039.094829,18301705.328876972,,,"HTTP 400: {""message"":""Call failed. Contract simulation failed. If the issue persists, create a support ticket and report this."",""error"":""Bad Request""}",2026-12-03T163915Z
+PT-reUSD-10DEC2026,17278683.9150559,17244449.084707778,9936902.023582,0.42376227997947724,,2026-12-03T163917Z
+PT-USD3-17DEC2026,0.700412,0.6927518367548327,0.696721,-0.005729560045283799,,2026-12-03T163918Z
